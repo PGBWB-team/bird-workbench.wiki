@@ -1,8 +1,20 @@
 Some introductory words go here.
+### [📖 Background](background)
+- [Project Purpose and Goals](background-project-purpose)
+- [Audience and Context](background-audience-context)
 
-- [Getting Started](getting-started)
-- [Installation Guide](installation)
-- [User Guide](user-guide)
-- [Architecture](architecture)
-- [Contributing](contributing)
-- [FAQ](faq)
+### [👤 User Guide](user-guide)
+- [Installation and Configuration](user-guide-installation)
+- [Basic and Advanced Usage](user-guide-usage)
+- [Troubleshooting](user-guide-troubleshooting)
+
+### [🏗️ Architecture](architecture)
+- [System Overview and Diagrams](architecture-overview)
+- [Components and Data Flow](architecture-components)
+
+### [🔁 Workflows](workflows)
+- [Development and Testing Process](workflows-dev-testing)
+- [Release and Deployment Steps](workflows-release)
+
+### [❓ FAQ](faq)
+- [Common Issues and Answers](faq-common-issues)
