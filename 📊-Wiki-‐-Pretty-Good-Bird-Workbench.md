@@ -6,7 +6,7 @@ Some introductory words go here.
 
 ### [👤 User Guide](user-guide)
 - [Installation and Configuration](user-guide-installation)
-- [Basic and Advanced Usage](user-guide-usage)
+- [Workflows](user-guide-workflows)
 - [Troubleshooting](user-guide-troubleshooting)
 
 ### [🏗️ Architecture](architecture)
