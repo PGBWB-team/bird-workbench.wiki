@@ -7,6 +7,7 @@ Some introductory words go here.
 ### [👤 User Guide](user-guide)
 - [Installation and Configuration](user-guide-installation)
 - [Workflows](user-guide-workflows)
+  - [Prepare Audio Data] (user-guide-workflows-prepare_data)
 - [Troubleshooting](user-guide-troubleshooting)
 
 ### [🏗️ Architecture](architecture)
