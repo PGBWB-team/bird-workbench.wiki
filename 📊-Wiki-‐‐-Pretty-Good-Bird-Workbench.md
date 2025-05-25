@@ -7,6 +7,8 @@ Some introductory words go here.
 ### [👤 User Guide](user-guide)
 - [Installation and Configuration](user-guide-installation)
 - [Workflows](user-guide-workflows)
+  - [Workflows](user-guide-workflows)
+    - [Workflows](user-guide-workflows)
 - [Troubleshooting](user-guide-troubleshooting)
 
 ### [🏗️ Architecture](architecture)
