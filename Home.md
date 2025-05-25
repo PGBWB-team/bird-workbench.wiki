@@ -1,24 +1,22 @@
 Some introductory words go here.
 
-### [[📖 Background]]
-- [Project Purpose and Goals](background-project-purpose)
-- [Audience and Context](background-audience-context)
+### 📖 Background
+- [[Project Purpose and Goals]]
+- [[Audience and Context]]
 
-### [👤 User Guide](user-guide)
-- [Installation and Configuration](user-guide-installation)
-- [Workflows](user-guide-workflows)
-  - [Workflows](user-guide-workflows)
-    - [Workflows](user-guide-workflows)
-- [Troubleshooting](user-guide-troubleshooting)
+### 👤 How To
+- [[Installation and Configuration]]
+- [[Workflows]]
+- [[Troubleshooting]]
 
-### [🏗️ Architecture](architecture)
-- [System Overview and Diagrams](architecture-overview)
-- [Components and Data Flow](architecture-components)
+### 🏗️ Architecture
+- [[System Overview and Diagrams]]
+- [[Components and Data Flow]]
 
-### [🔁 Workflows](workflows)
-- [Development and Testing Process](workflows-dev-testing)
-- [Release and Deployment Steps](workflows-release)
+### 🔁 Workflows
+- [[Development and Testing Process]]
+- [[Release and Deployment Steps]]
 
-### [❓ FAQ](faq)
-- [Common Issues and Answers](faq-common-issues)
+###❓ FAQ
+- [[Common Issues and Answers]]
 
