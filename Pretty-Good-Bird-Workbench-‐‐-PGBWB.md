@@ -13,6 +13,6 @@ Some introductory words go here.
 - [[System Overview and Diagrams]]
 - [[Components and Data Flow]]
 
-###❓ Puzzlers
+### ❓ Puzzlers
 - [[Common Issues and Answers]]
 
