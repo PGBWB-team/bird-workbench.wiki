@@ -1,6 +1,6 @@
 Some introductory words go here.
 
-### [📖 Background](background)
+### [[📖 Background]]
 - [Project Purpose and Goals](background-project-purpose)
 - [Audience and Context](background-audience-context)
 
