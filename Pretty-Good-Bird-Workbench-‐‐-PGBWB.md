@@ -1,6 +1,6 @@
 Some introductory words go here.
 
-### 📖 Background
+### 📖 What up
 - [[Project Purpose and Goals]]
 - [[Audience and Context]]
 
@@ -9,14 +9,10 @@ Some introductory words go here.
 - [[Workflows]]
 - [[Troubleshooting]]
 
-### 🏗️ Architecture
+### 🏗️ What is
 - [[System Overview and Diagrams]]
 - [[Components and Data Flow]]
 
-### 🔁 Workflows
-- [[Development and Testing Process]]
-- [[Release and Deployment Steps]]
-
-###❓ FAQ
+###❓ Puzzlers
 - [[Common Issues and Answers]]
 
